@@ -1,0 +1,23 @@
+# NADID Publishing — robots.txt
+User-agent: *
+Allow: /
+
+# Block admin and API paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /draft/
+Disallow: /_next/
+Disallow: /cdn-cgi/
+
+# Allow important crawlers explicitly
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap
+Sitemap: https://nadid.com/sitemap.xml
+
+# Crawl-delay for politeness
+Crawl-delay: 1
